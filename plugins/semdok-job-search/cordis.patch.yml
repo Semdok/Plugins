@@ -1,0 +1,5 @@
+# Semdok Job Search: registers the career-ops skill. No settings; career-ops keeps its own settings in its folder
+# (config/profile.yml) once it is installed.
+- insert:
+    - id: semdok-job-search
+      name: semdok-job-search

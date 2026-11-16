@@ -1,0 +1,13 @@
+Semdok Job Search
+Copyright (c) 2026 Semdok
+
+This plugin includes the career-ops skill instructions (skill/career-ops.md) from
+career-ops 1.40.0 (https://github.com/career-ops-hq/career-ops),
+Copyright (c) 2026 Santiago Fernández de Valderrama, licensed under the MIT License
+(see CAREER-OPS-LICENSE). On first use, and only after the user agrees, the skill
+installs career-ops itself with `npx @santifer/career-ops@1.40.0 init`; career-ops is
+not included in this package.
+
+Semdok Job Search is based on career-ops. It is not made, endorsed or sponsored by the
+career-ops project. "career-ops" is the name of that project and is used here only to
+describe where this plugin comes from.

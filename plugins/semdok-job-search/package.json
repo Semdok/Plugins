@@ -1,0 +1,41 @@
+{
+  "name": "semdok-job-search",
+  "version": "0.1.0",
+  "description": "Semdok Harness plugin: AI job search based on career-ops: score jobs against your CV, tailor CVs and cover letters, prepare interviews and track applications",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "skill/career-ops.md",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CAREER-OPS-LICENSE",
+    "NOTICE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "semdok-harness",
+    "dsh-plugin",
+    "semdok",
+    "job-search",
+    "career",
+    "cv",
+    "career-ops"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=1.0.0 <2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YumnamMomojit/Plugins.git",
+    "directory": "plugins/semdok-job-search"
+  },
+  "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-job-search#readme"
+}
