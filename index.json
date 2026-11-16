@@ -130,6 +130,37 @@
       "icon": "icons/semdok-egm.svg"
     },
     {
+      "name": "semdok-job-search",
+      "title": {
+        "en": "Semdok Job Search"
+      },
+      "description": {
+        "en": "AI job search based on career-ops: checks a job is still open, scores it against your CV, tailors your CV, cover letter and answers, preps interviews and tracks applications. Drafts only; you press Submit."
+      },
+      "author": "Semdok",
+      "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-job-search#readme",
+      "repository": {
+        "url": "https://github.com/YumnamMomojit/Plugins",
+        "directory": "plugins/semdok-job-search"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794832839,
+          "engines": {
+            "dsh": ">=1.0.0 <2.0.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/YumnamMomojit/Plugins",
+            "commit": "bc879a6db2fde6ca7ea9b78ebbb3194c9b2f74b2",
+            "path": "plugins/semdok-job-search"
+          }
+        }
+      ],
+      "icon": "icons/semdok-job-search.svg"
+    },
+    {
       "name": "semdok-live",
       "title": {
         "en": "Sem Live Assistant"
