@@ -1,6 +1,6 @@
 {
   "name": "semdok-browser",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Semdok Harness plugin: browse the web like a person with browser-use on your Semdok models, in a real Chrome or Edge window",
   "type": "module",
   "main": "index.js",
@@ -29,11 +29,11 @@
     }
   },
   "engines": {
-    "dsh": ">=1.0.0 <2.0.0"
+    "dsh": ">=1.2.7 <2.0.0"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-tools": "*",
-    "@deepseek-ai/dsh-home-paths": "*"
+    "@semdok/tools": "*",
+    "@semdok/home-paths": "*"
   },
   "repository": {
     "type": "git",

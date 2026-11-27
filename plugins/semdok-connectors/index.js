@@ -7,9 +7,9 @@
 import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import * as McpClient from '@deepseek-ai/dsh-mcp-client'
-import { resolveDshHome } from '@deepseek-ai/dsh-home-paths'
-import { defineTool } from '@deepseek-ai/dsh-tools'
+import * as McpClient from '@semdok/mcp-client'
+import { resolveDshHome } from '@semdok/home-paths'
+import { defineTool } from '@semdok/tools'
 import { registerVercelTools, vercelApi } from './vercel.js'
 import {
   DATABRICKS_SERVERS, KEYED, SERVERS, appRuntime, databricksCliProfile, databricksOrigin, exists, gmailEntry, gmailFiles,

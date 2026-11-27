@@ -1,7 +1,7 @@
 // Vercel for the agent through Vercel's REST API with one token. Vercel's hosted MCP server signs in only through
 // OAuth, so this connector calls the API itself. Every tool reads; none deploys, deletes or changes settings, and
 // environment variables are listed by name only, never by value.
-import { defineTool } from '@deepseek-ai/dsh-tools'
+import { defineTool } from '@semdok/tools'
 
 const API = 'https://api.vercel.com'
 const REPORT = {

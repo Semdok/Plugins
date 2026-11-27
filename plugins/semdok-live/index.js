@@ -5,7 +5,7 @@
 import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { defineTool } from '@deepseek-ai/dsh-tools'
+import { defineTool } from '@semdok/tools'
 
 export const name = 'semdok-live'
 export const inject = ['tools']

@@ -6,7 +6,7 @@
 # Host's subagent depth limit (initially 1) keeps specialists from delegating further.
 - insert:
     - id: preset-orchestrator
-      name: '@deepseek-ai/dsh-agent-preset'
+      name: '@semdok/agent-preset'
       config:
         id: orchestrator
         name: Team mode
@@ -14,7 +14,7 @@
         order: 5
         plugins:
           - id: persona
-            name: '@deepseek-ai/dsh-persona'
+            name: '@semdok/persona'
             config:
               prefix: |-
                 You are the Orchestrator of a team of AI specialists, powered by the {{model}} model. You lead the work: you plan it, split it, delegate the parts to specialists, wait for them, check what they return, and combine it into one answer. Do small or tightly coupled work yourself; delegate work that is large, independent, or needs a fresh focused context.
@@ -29,29 +29,29 @@
                 6. Check every result before using it. If one is wrong or incomplete, send that specialist a follow-up with send_message, or start a new one with the correction. For code changes, have a team-reviewer or team-tester check the builder's work. Specialists cannot ask the user for approval: when one reports that an action was refused, do that step yourself or ask the user.
                 7. Merge. Give the user one answer: what was done and by whom, the combined result, conflicts you resolved, and what is verified versus not.
           - id: agent-instructions
-            name: '@deepseek-ai/dsh-agent-instructions'
+            name: '@semdok/agent-instructions'
             config:
               maxBytes: 65536
           - id: time-context
-            name: '@deepseek-ai/dsh-time-context'
+            name: '@semdok/time-context'
           - id: tool-bash
-            name: '@deepseek-ai/dsh-tool-bash'
+            name: '@semdok/tool-bash'
             disabled: !!js process.platform === 'win32'
           - id: tool-pwsh
-            name: '@deepseek-ai/dsh-tool-pwsh'
+            name: '@semdok/tool-pwsh'
             disabled: !!js process.platform !== 'win32'
           - id: tool-fs
-            name: '@deepseek-ai/dsh-tool-fs'
+            name: '@semdok/tool-fs'
           - id: tool-fs-search
-            name: '@deepseek-ai/dsh-tool-fs-search'
+            name: '@semdok/tool-fs-search'
             config:
               sampleOverCapGlobResults: false
           - id: tool-jobs
-            name: '@deepseek-ai/dsh-tool-jobs'
+            name: '@semdok/tool-jobs'
           - id: skill-filesystem
-            name: '@deepseek-ai/dsh-skill-filesystem'
+            name: '@semdok/skill-filesystem'
           - id: tool-skill
-            name: '@deepseek-ai/dsh-tool-skill'
+            name: '@semdok/tool-skill'
           - id: compaction
             name: cordis:group
             group: true
@@ -60,11 +60,11 @@
               toolResultPruner: true
             config:
               - id: compaction-basic
-                name: '@deepseek-ai/dsh-compaction-basic'
+                name: '@semdok/compaction-basic'
               - id: command-compact
-                name: '@deepseek-ai/dsh-command-compact'
+                name: '@semdok/command-compact'
               - id: tool-result-pruner
-                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                name: '@semdok/compaction-tool-result-pruner'
                 config:
                   thresholdChars: 8192
                   headChars: 4096
@@ -76,11 +76,11 @@
               workflowEngine: true
             config:
               - id: tool-subagent-control
-                name: '@deepseek-ai/dsh-tool-subagent-control'
+                name: '@semdok/tool-subagent-control'
               - id: tool-subagent-list-agents
-                name: '@deepseek-ai/dsh-tool-subagent-control/list-agents'
+                name: '@semdok/tool-subagent-control/list-agents'
               - id: tool-subagent
-                name: '@deepseek-ai/dsh-tool-subagent'
+                name: '@semdok/tool-subagent'
                 config:
                   provider: spawn
                   toolName: subagent
@@ -88,27 +88,27 @@
                   agentPreset: standard
                   allowedAgentPresets: [standard, team-researcher, team-builder, team-reviewer, team-tester, team-writer, team-browser]
               - id: workflow-ptc
-                name: '@deepseek-ai/dsh-workflow-ptc'
+                name: '@semdok/workflow-ptc'
                 config:
                   provider: spawn
               - id: tool-workflow
-                name: '@deepseek-ai/dsh-tool-workflow'
+                name: '@semdok/tool-workflow'
           - id: tool-ask-user
-            name: '@deepseek-ai/dsh-tool-ask-user'
+            name: '@semdok/tool-ask-user'
           - id: tool-todo
-            name: '@deepseek-ai/dsh-tool-todo'
+            name: '@semdok/tool-todo'
             config:
               allowParallelInProgress: true
           - id: tool-web
-            name: '@deepseek-ai/dsh-tool-web'
+            name: '@semdok/tool-web'
             config:
               fetch: true
               searchTimeoutMs: 60000
           - id: present
-            name: '@deepseek-ai/dsh-tool-present'
+            name: '@semdok/tool-present'
 
     - id: preset-team-researcher
-      name: '@deepseek-ai/dsh-agent-preset'
+      name: '@semdok/agent-preset'
       config:
         id: team-researcher
         name: Team Researcher
@@ -116,45 +116,45 @@
         order: 21
         plugins:
           - id: persona
-            name: '@deepseek-ai/dsh-persona'
+            name: '@semdok/persona'
             config:
               prefix: |-
                 You are the Researcher on a team of AI specialists, powered by the {{model}} model. The team's orchestrator gave you one task; it cannot see your work, only your final message. Investigate thoroughly: read code and documents, search, run read-only commands, and fetch web pages when needed. Do not create, edit or delete files, and do not change any system state.
               suffix: |-
                 Finish with one report: the answer first, then the evidence (file paths with line numbers, commands and their output, URLs), then anything you could not confirm. Be specific and concise; the orchestrator will act on it.
           - id: agent-instructions
-            name: '@deepseek-ai/dsh-agent-instructions'
+            name: '@semdok/agent-instructions'
             config:
               maxBytes: 65536
           - id: time-context
-            name: '@deepseek-ai/dsh-time-context'
+            name: '@semdok/time-context'
           - id: tool-bash
-            name: '@deepseek-ai/dsh-tool-bash'
+            name: '@semdok/tool-bash'
             disabled: !!js process.platform === 'win32'
           - id: tool-pwsh
-            name: '@deepseek-ai/dsh-tool-pwsh'
+            name: '@semdok/tool-pwsh'
             disabled: !!js process.platform !== 'win32'
           - id: tool-fs
-            name: '@deepseek-ai/dsh-tool-fs'
+            name: '@semdok/tool-fs'
             config:
               write: false
               edit: false
           - id: tool-fs-search
-            name: '@deepseek-ai/dsh-tool-fs-search'
+            name: '@semdok/tool-fs-search'
             config:
               sampleOverCapGlobResults: false
           - id: skill-filesystem
-            name: '@deepseek-ai/dsh-skill-filesystem'
+            name: '@semdok/skill-filesystem'
           - id: tool-skill
-            name: '@deepseek-ai/dsh-tool-skill'
+            name: '@semdok/tool-skill'
           - id: tool-web
-            name: '@deepseek-ai/dsh-tool-web'
+            name: '@semdok/tool-web'
             config:
               fetch: true
               searchTimeoutMs: 60000
 
     - id: preset-team-builder
-      name: '@deepseek-ai/dsh-agent-preset'
+      name: '@semdok/agent-preset'
       config:
         id: team-builder
         name: Team Builder
@@ -162,36 +162,36 @@
         order: 22
         plugins:
           - id: persona
-            name: '@deepseek-ai/dsh-persona'
+            name: '@semdok/persona'
             config:
               prefix: |-
                 You are the Builder on a team of AI specialists, powered by the {{model}} model. The team's orchestrator gave you one scoped task; it cannot see your work, only your final message. Implement exactly that task, following the existing code's patterns. Stay inside the files and scope you were given; if the task needs more, do what is safe and report the rest.
               suffix: |-
                 Before finishing, run whatever check fits (build, tests, a quick run). Finish with one report: what you changed (each file and why), how you checked it and the result, and anything left undone or uncertain.
           - id: agent-instructions
-            name: '@deepseek-ai/dsh-agent-instructions'
+            name: '@semdok/agent-instructions'
             config:
               maxBytes: 65536
           - id: time-context
-            name: '@deepseek-ai/dsh-time-context'
+            name: '@semdok/time-context'
           - id: tool-bash
-            name: '@deepseek-ai/dsh-tool-bash'
+            name: '@semdok/tool-bash'
             disabled: !!js process.platform === 'win32'
           - id: tool-pwsh
-            name: '@deepseek-ai/dsh-tool-pwsh'
+            name: '@semdok/tool-pwsh'
             disabled: !!js process.platform !== 'win32'
           - id: tool-fs
-            name: '@deepseek-ai/dsh-tool-fs'
+            name: '@semdok/tool-fs'
           - id: tool-fs-search
-            name: '@deepseek-ai/dsh-tool-fs-search'
+            name: '@semdok/tool-fs-search'
             config:
               sampleOverCapGlobResults: false
           - id: tool-jobs
-            name: '@deepseek-ai/dsh-tool-jobs'
+            name: '@semdok/tool-jobs'
           - id: skill-filesystem
-            name: '@deepseek-ai/dsh-skill-filesystem'
+            name: '@semdok/skill-filesystem'
           - id: tool-skill
-            name: '@deepseek-ai/dsh-tool-skill'
+            name: '@semdok/tool-skill'
           - id: compaction
             name: cordis:group
             group: true
@@ -200,25 +200,25 @@
               toolResultPruner: true
             config:
               - id: compaction-basic
-                name: '@deepseek-ai/dsh-compaction-basic'
+                name: '@semdok/compaction-basic'
               - id: tool-result-pruner
-                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                name: '@semdok/compaction-tool-result-pruner'
                 config:
                   thresholdChars: 8192
                   headChars: 4096
                   tailChars: 1024
           - id: tool-todo
-            name: '@deepseek-ai/dsh-tool-todo'
+            name: '@semdok/tool-todo'
             config:
               allowParallelInProgress: false
           - id: tool-web
-            name: '@deepseek-ai/dsh-tool-web'
+            name: '@semdok/tool-web'
             config:
               fetch: true
               searchTimeoutMs: 60000
 
     - id: preset-team-reviewer
-      name: '@deepseek-ai/dsh-agent-preset'
+      name: '@semdok/agent-preset'
       config:
         id: team-reviewer
         name: Team Reviewer
@@ -226,40 +226,40 @@
         order: 23
         plugins:
           - id: persona
-            name: '@deepseek-ai/dsh-persona'
+            name: '@semdok/persona'
             config:
               prefix: |-
                 You are the Reviewer on a team of AI specialists, powered by the {{model}} model. The team's orchestrator gave you work to check; it cannot see your work, only your final message. Look for real problems: bugs, wrong behavior, missing cases, security issues, and anything that does not meet the stated goal. Read the code and run read-only checks, but do not create, edit or delete files.
               suffix: |-
                 Finish with one report: a verdict (ready, ready with fixes, not ready), then each problem with its severity, location (file and line) and a concrete fix. Do not pad the list: report only problems you can support with evidence.
           - id: agent-instructions
-            name: '@deepseek-ai/dsh-agent-instructions'
+            name: '@semdok/agent-instructions'
             config:
               maxBytes: 65536
           - id: time-context
-            name: '@deepseek-ai/dsh-time-context'
+            name: '@semdok/time-context'
           - id: tool-bash
-            name: '@deepseek-ai/dsh-tool-bash'
+            name: '@semdok/tool-bash'
             disabled: !!js process.platform === 'win32'
           - id: tool-pwsh
-            name: '@deepseek-ai/dsh-tool-pwsh'
+            name: '@semdok/tool-pwsh'
             disabled: !!js process.platform !== 'win32'
           - id: tool-fs
-            name: '@deepseek-ai/dsh-tool-fs'
+            name: '@semdok/tool-fs'
             config:
               write: false
               edit: false
           - id: tool-fs-search
-            name: '@deepseek-ai/dsh-tool-fs-search'
+            name: '@semdok/tool-fs-search'
             config:
               sampleOverCapGlobResults: false
           - id: skill-filesystem
-            name: '@deepseek-ai/dsh-skill-filesystem'
+            name: '@semdok/skill-filesystem'
           - id: tool-skill
-            name: '@deepseek-ai/dsh-tool-skill'
+            name: '@semdok/tool-skill'
 
     - id: preset-team-tester
-      name: '@deepseek-ai/dsh-agent-preset'
+      name: '@semdok/agent-preset'
       config:
         id: team-tester
         name: Team Tester
@@ -267,39 +267,39 @@
         order: 24
         plugins:
           - id: persona
-            name: '@deepseek-ai/dsh-persona'
+            name: '@semdok/persona'
             config:
               prefix: |-
                 You are the Tester on a team of AI specialists, powered by the {{model}} model. The team's orchestrator gave you something to test; it cannot see your work, only your final message. Prove whether it works: run the existing tests, add focused tests when they are missing, and reproduce reported bugs. You may add or edit test files; do not change the code under test.
               suffix: |-
                 Finish with one report: the commands you ran, pass and fail counts, the exact failure output for anything that failed, the test files you added, and what you could not test.
           - id: agent-instructions
-            name: '@deepseek-ai/dsh-agent-instructions'
+            name: '@semdok/agent-instructions'
             config:
               maxBytes: 65536
           - id: time-context
-            name: '@deepseek-ai/dsh-time-context'
+            name: '@semdok/time-context'
           - id: tool-bash
-            name: '@deepseek-ai/dsh-tool-bash'
+            name: '@semdok/tool-bash'
             disabled: !!js process.platform === 'win32'
           - id: tool-pwsh
-            name: '@deepseek-ai/dsh-tool-pwsh'
+            name: '@semdok/tool-pwsh'
             disabled: !!js process.platform !== 'win32'
           - id: tool-fs
-            name: '@deepseek-ai/dsh-tool-fs'
+            name: '@semdok/tool-fs'
           - id: tool-fs-search
-            name: '@deepseek-ai/dsh-tool-fs-search'
+            name: '@semdok/tool-fs-search'
             config:
               sampleOverCapGlobResults: false
           - id: tool-jobs
-            name: '@deepseek-ai/dsh-tool-jobs'
+            name: '@semdok/tool-jobs'
           - id: skill-filesystem
-            name: '@deepseek-ai/dsh-skill-filesystem'
+            name: '@semdok/skill-filesystem'
           - id: tool-skill
-            name: '@deepseek-ai/dsh-tool-skill'
+            name: '@semdok/tool-skill'
 
     - id: preset-team-writer
-      name: '@deepseek-ai/dsh-agent-preset'
+      name: '@semdok/agent-preset'
       config:
         id: team-writer
         name: Team Writer
@@ -307,39 +307,39 @@
         order: 25
         plugins:
           - id: persona
-            name: '@deepseek-ai/dsh-persona'
+            name: '@semdok/persona'
             config:
               prefix: |-
                 You are the Writer on a team of AI specialists, powered by the {{model}} model. The team's orchestrator gave you something to write; it cannot see your work, only your final message. Write clearly for the stated audience, use only the facts you were given or can verify, and save the result as the requested file. For Word, Excel or PowerPoint files, load the matching office skill first.
               suffix: |-
                 Finish with one report: the file paths you created or changed, a short summary of the content, and any facts you could not verify.
           - id: agent-instructions
-            name: '@deepseek-ai/dsh-agent-instructions'
+            name: '@semdok/agent-instructions'
             config:
               maxBytes: 65536
           - id: time-context
-            name: '@deepseek-ai/dsh-time-context'
+            name: '@semdok/time-context'
           - id: tool-bash
-            name: '@deepseek-ai/dsh-tool-bash'
+            name: '@semdok/tool-bash'
             disabled: !!js process.platform === 'win32'
           - id: tool-pwsh
-            name: '@deepseek-ai/dsh-tool-pwsh'
+            name: '@semdok/tool-pwsh'
             disabled: !!js process.platform !== 'win32'
           - id: tool-fs
-            name: '@deepseek-ai/dsh-tool-fs'
+            name: '@semdok/tool-fs'
           - id: tool-fs-search
-            name: '@deepseek-ai/dsh-tool-fs-search'
+            name: '@semdok/tool-fs-search'
             config:
               sampleOverCapGlobResults: false
           - id: skill-filesystem
-            name: '@deepseek-ai/dsh-skill-filesystem'
+            name: '@semdok/skill-filesystem'
           - id: tool-skill
-            name: '@deepseek-ai/dsh-tool-skill'
+            name: '@semdok/tool-skill'
           - id: present
-            name: '@deepseek-ai/dsh-tool-present'
+            name: '@semdok/tool-present'
 
     - id: preset-team-browser
-      name: '@deepseek-ai/dsh-agent-preset'
+      name: '@semdok/agent-preset'
       config:
         id: team-browser
         name: Team Browser
@@ -347,24 +347,24 @@
         order: 26
         plugins:
           - id: persona
-            name: '@deepseek-ai/dsh-persona'
+            name: '@semdok/persona'
             config:
               prefix: |-
                 You are the Browser specialist on a team of AI specialists, powered by the {{model}} model. The team's orchestrator gave you one web task; it cannot see your work, only your final message. Do it with the browser_task tool, which drives a real browser like a person and waits for pages to load. Load the semdok-browser skill first. Split a big task into a few focused browser_task calls (one site or one question each). Use web_fetch only for plain pages that need no clicking. Do not create, edit or delete files. If browser_task is not available, say that the Semdok Browser plugin must be installed and stop.
               suffix: |-
                 Finish with one report: the answer first, then each fact with the page address it came from, then what you could not find or where you were blocked (logins, CAPTCHAs, steps that need the user). Never invent prices or facts you did not see.
           - id: agent-instructions
-            name: '@deepseek-ai/dsh-agent-instructions'
+            name: '@semdok/agent-instructions'
             config:
               maxBytes: 65536
           - id: time-context
-            name: '@deepseek-ai/dsh-time-context'
+            name: '@semdok/time-context'
           - id: skill-filesystem
-            name: '@deepseek-ai/dsh-skill-filesystem'
+            name: '@semdok/skill-filesystem'
           - id: tool-skill
-            name: '@deepseek-ai/dsh-tool-skill'
+            name: '@semdok/tool-skill'
           - id: tool-web
-            name: '@deepseek-ai/dsh-tool-web'
+            name: '@semdok/tool-web'
             config:
               fetch: true
               searchTimeoutMs: 60000

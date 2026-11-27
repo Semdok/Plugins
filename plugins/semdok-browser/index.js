@@ -6,8 +6,8 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { randomUUID } from 'node:crypto'
-import { defineTool } from '@deepseek-ai/dsh-tools'
-import { resolveDshHome } from '@deepseek-ai/dsh-home-paths'
+import { defineTool } from '@semdok/tools'
+import { resolveDshHome } from '@semdok/home-paths'
 
 export const name = 'semdok-browser'
 export const inject = ['tools', 'credentials']
