@@ -1,6 +1,6 @@
 {
   "name": "semdok-connectors",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Semdok Harness plugin: BigQuery, Databricks, Gmail, Stripe, GitHub, Supabase, Linear, Notion and Vercel connectors for the agent, through MCP servers with safe defaults",
   "type": "module",
   "main": "index.js",

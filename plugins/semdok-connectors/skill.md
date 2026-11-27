@@ -17,8 +17,9 @@ The semdok-connectors plugin connects MCP servers. A connected connector's tools
    - **Databricks** needs the workspace URL. Its access token is stored by the user, outside the chat, as the setup
      steps in the tool's report explain. Servers: `genie_one` (business questions in plain language), `sql` (run SQL
      on a SQL warehouse), `genie_space` (one curated Genie Agent; needs its space ID).
-   - **Gmail** needs the user's own Google Cloud OAuth client file; then call `connectors_gmail_sign_in`, which opens
-     Google's consent screen in the user's browser. Ask for sending (`allow_send`) only when the user explicitly
+   - **Gmail:** in Semdok Harness 1.2.7 and later, send the user to **Skills Hub → Explore → Gmail → Sign in with
+     Google**; Gmail connects by itself afterwards. Otherwise it needs the user's own Google Cloud OAuth client file;
+     then call `connectors_gmail_sign_in`, which opens Google's consent screen in the user's browser. Ask for sending (`allow_send`) only when the user explicitly
      wants the agent to send email.
    - **Stripe, GitHub, Supabase, Linear, Notion and Vercel** need only a key. The user adds it in **Skills Hub → Explore**
      (the + button on the service), which saves it privately; the connector then connects by itself. If one is not

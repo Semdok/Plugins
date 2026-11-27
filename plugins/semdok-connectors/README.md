@@ -78,6 +78,13 @@ others still connect and the agent tells you which one failed and why.
 
 ### Gmail
 
+**Semdok Harness 1.2.7 and later:** open **Skills Hub → Explore → Gmail** and click **Sign in with Google**. Google
+opens in your normal browser (Google does not allow signing in inside app browsers); choose your account and allow
+access. The agent gets read and draft access only, and Gmail connects as soon as you are back in Harness. Your sign-in
+stays in `~/.gmail-mcp/credentials.json` on your computer.
+
+**Older versions, or with your own Google client:**
+
 1. In the [Google Cloud Console](https://console.cloud.google.com/), pick or create a project, enable the **Gmail
    API**, set up the **OAuth consent screen** (add your Google account as a test user), then create an **OAuth client**
    of type **Desktop app** and download its JSON file.

@@ -488,6 +488,17 @@ export function apply(ctx, config = {}) {
     }
   })
 
+  // "Sign in with Google" in Skills Hub → Gmail (Semdok Harness 1.2.7 and later) wrote the sign-in where the Gmail server
+  // reads it: turn Gmail on and connect, as connectors_gmail_sign_in does after its own sign-in.
+  ctx.on('plugin-market/gmail-signed-in', () => {
+    const all = readSettings(settingsFile)
+    if (all.gmail?.enabled !== true) {
+      all.gmail = { ...all.gmail, enabled: true }
+      writeSettings(settingsFile, all)
+    }
+    refresh('gmail').catch(() => {})
+  })
+
   // Connect what was turned on before, in the background: a first-time download must not hold up startup.
   for (const key of CONNECTORS) {
     if (KEYED[key] ? settingsOf(key).enabled !== false : settingsOf(key).enabled) refresh(key).catch(() => {})
