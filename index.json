@@ -85,15 +85,15 @@
       },
       "versions": [
         {
-          "version": "0.3.0",
-          "publishTimestamp": 1793793330,
+          "version": "0.3.1",
+          "publishTimestamp": 1795773084,
           "engines": {
             "dsh": ">=1.0.0 <2.0.0"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "1bd192969c1f7cae1a755921efef77b5f572cd7d",
+            "commit": "d97bfb72f1c11018c827e5e4fd73859cac7d9c3f",
             "path": "plugins/semdok-connectors"
           }
         }
