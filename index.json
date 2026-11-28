@@ -23,15 +23,15 @@
       },
       "versions": [
         {
-          "version": "0.2.1",
-          "publishTimestamp": 1793776663,
+          "version": "0.3.0",
+          "publishTimestamp": 1795835785,
           "engines": {
-            "dsh": ">=1.0.0 <2.0.0"
+            "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "b9ce88124a0b233d36973a641494e354ee3ed5b4",
+            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
             "path": "plugins/semdok-agent-team"
           }
         }
@@ -54,15 +54,15 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1793776663,
+          "version": "0.2.0",
+          "publishTimestamp": 1795835785,
           "engines": {
-            "dsh": ">=1.0.0 <2.0.0"
+            "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "b9ce88124a0b233d36973a641494e354ee3ed5b4",
+            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
             "path": "plugins/semdok-browser"
           }
         }
@@ -85,15 +85,15 @@
       },
       "versions": [
         {
-          "version": "0.3.1",
-          "publishTimestamp": 1795773084,
+          "version": "0.4.0",
+          "publishTimestamp": 1795835785,
           "engines": {
-            "dsh": ">=1.0.0 <2.0.0"
+            "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "d97bfb72f1c11018c827e5e4fd73859cac7d9c3f",
+            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
             "path": "plugins/semdok-connectors"
           }
         }
@@ -176,15 +176,15 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1793776663,
+          "version": "0.2.0",
+          "publishTimestamp": 1795835785,
           "engines": {
-            "dsh": ">=1.0.0 <2.0.0"
+            "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "b9ce88124a0b233d36973a641494e354ee3ed5b4",
+            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
             "path": "plugins/semdok-live"
           }
         }
@@ -207,15 +207,15 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1793776663,
+          "version": "0.2.0",
+          "publishTimestamp": 1795835785,
           "engines": {
-            "dsh": ">=1.0.0 <2.0.0"
+            "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "b9ce88124a0b233d36973a641494e354ee3ed5b4",
+            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
             "path": "plugins/semdok-tradingagents"
           }
         }
