@@ -10,8 +10,8 @@ and you press Submit**: it never submits an application or sends an email.
 In Semdok Harness, either:
 
 - **Skills Hub → Explore**, with the Semdok Plugins market
-  (`https://raw.githubusercontent.com/YumnamMomojit/Plugins/main/index.json`), then **Install** on *Semdok Job Search*; or
-- **Skills Hub → Add skill pack**, and enter `github:YumnamMomojit/Plugins#main&path:/plugins/semdok-job-search`.
+  (`https://raw.githubusercontent.com/Semdok/Plugins/main/index.json`), then **Install** on *Semdok Job Search*; or
+- **Skills Hub → Add skill pack**, and enter `github:Semdok/Plugins#main&path:/plugins/semdok-job-search`.
 
 You need **Node.js 22.13 or newer** (https://nodejs.org).
 

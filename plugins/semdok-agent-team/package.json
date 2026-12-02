@@ -28,8 +28,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YumnamMomojit/Plugins.git",
+    "url": "git+https://github.com/Semdok/Plugins.git",
     "directory": "plugins/semdok-agent-team"
   },
-  "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-agent-team#readme"
+  "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-agent-team#readme"
 }

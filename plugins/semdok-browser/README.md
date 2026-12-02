@@ -10,8 +10,8 @@ page addresses.
 In Semdok Harness, either:
 
 - **Skills Hub → Explore** (**Plugins → Discover** before 1.2), with the Semdok Plugins market
-  (`https://raw.githubusercontent.com/YumnamMomojit/Plugins/main/index.json`), then **Install** on *Semdok Browser*; or
-- **Skills Hub → Add skill pack** (**Plugins → Add plugin** before 1.2), and enter `github:YumnamMomojit/Plugins#main&path:/plugins/semdok-browser`.
+  (`https://raw.githubusercontent.com/Semdok/Plugins/main/index.json`), then **Install** on *Semdok Browser*; or
+- **Skills Hub → Add skill pack** (**Plugins → Add plugin** before 1.2), and enter `github:Semdok/Plugins#main&path:/plugins/semdok-browser`.
 
 Then click **Enable now**. You need Google Chrome or Microsoft Edge (Edge comes with Windows). The first browsing task
 installs browser-use (about 300 MB, a few minutes, once).

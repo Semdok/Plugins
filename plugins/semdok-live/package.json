@@ -34,8 +34,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YumnamMomojit/Plugins.git",
+    "url": "git+https://github.com/Semdok/Plugins.git",
     "directory": "plugins/semdok-live"
   },
-  "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-live#readme"
+  "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-live#readme"
 }

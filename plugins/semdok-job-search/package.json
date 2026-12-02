@@ -34,8 +34,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YumnamMomojit/Plugins.git",
+    "url": "git+https://github.com/Semdok/Plugins.git",
     "directory": "plugins/semdok-job-search"
   },
-  "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-job-search#readme"
+  "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-job-search#readme"
 }

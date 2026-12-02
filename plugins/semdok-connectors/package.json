@@ -40,8 +40,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YumnamMomojit/Plugins.git",
+    "url": "git+https://github.com/Semdok/Plugins.git",
     "directory": "plugins/semdok-connectors"
   },
-  "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-connectors#readme"
+  "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-connectors#readme"
 }

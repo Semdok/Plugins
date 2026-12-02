@@ -12,8 +12,8 @@ just by asking the Semdok Harness agent.
 In Semdok Harness, either:
 
 - **Skills Hub → Explore** (**Plugins → Discover** before 1.2), with the Semdok Plugins market
-  (`https://raw.githubusercontent.com/YumnamMomojit/Plugins/main/index.json`), then **Install** on *Sem Live Assistant*; or
-- **Skills Hub → Add skill pack** (**Plugins → Add plugin** before 1.2), and enter `github:YumnamMomojit/Plugins#main&path:/plugins/semdok-live`.
+  (`https://raw.githubusercontent.com/Semdok/Plugins/main/index.json`), then **Install** on *Sem Live Assistant*; or
+- **Skills Hub → Add skill pack** (**Plugins → Add plugin** before 1.2), and enter `github:Semdok/Plugins#main&path:/plugins/semdok-live`.
 
 ## Use
 

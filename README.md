@@ -14,7 +14,7 @@ Plugins for [Semdok Harness](https://console.semdok.com).
 ## Install in Semdok Harness
 
 1. Open **Skills Hub → Explore → Add index source** (**Plugins → Discover** before 1.2).
-2. Paste the market link: `https://raw.githubusercontent.com/YumnamMomojit/Plugins/main/index.json`
+2. Paste the market link: `https://raw.githubusercontent.com/Semdok/Plugins/main/index.json`
 3. Open a plugin card and click **Install**.
 
 ## Add or update a plugin

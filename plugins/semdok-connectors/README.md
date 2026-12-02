@@ -24,8 +24,8 @@ server you do not use (BigQuery about 270 MB, Gmail about 250 MB unpacked). Data
 In Semdok Harness, either:
 
 - **Skills Hub → Explore** (**Plugins → Discover** before 1.2), with the Semdok Plugins market
-  (`https://raw.githubusercontent.com/YumnamMomojit/Plugins/main/index.json`), then **Install** on *Semdok Connectors*; or
-- **Skills Hub → Add skill pack** (**Plugins → Add plugin** before 1.2), and enter `github:YumnamMomojit/Plugins#main&path:/plugins/semdok-connectors`.
+  (`https://raw.githubusercontent.com/Semdok/Plugins/main/index.json`), then **Install** on *Semdok Connectors*; or
+- **Skills Hub → Add skill pack** (**Plugins → Add plugin** before 1.2), and enter `github:Semdok/Plugins#main&path:/plugins/semdok-connectors`.
 
 Then click **Enable now**.
 
