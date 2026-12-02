@@ -101,6 +101,32 @@
       "icon": "icons/semdok-connectors.svg"
     },
     {
+      "name": "semdok-cradle",
+      "title": "semdok-cradle",
+      "description": "Semdok Harness plugin: operate desktop apps and games with BAAI's Cradle agent on your Semdok models, using the real mouse and keyboard",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-cradle#readme",
+      "repository": {
+        "url": "https://github.com/Semdok/Plugins",
+        "directory": "plugins/semdok-cradle"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796198061,
+          "engines": {
+            "dsh": ">=1.2.7 <2.0.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Semdok/Plugins",
+            "commit": "87c6ca36be30af1fbaf83445a433987be3120e0c",
+            "path": "plugins/semdok-cradle"
+          }
+        }
+      ],
+      "icon": "icons/semdok-cradle.svg"
+    },
+    {
       "name": "semdok-egm",
       "title": {
         "en": "Design Review"
