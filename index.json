@@ -16,22 +16,22 @@
         "en": "Team mode: a lead agent splits big tasks across specialist agents (researcher, builder, reviewer, tester, writer) that work in parallel, then checks and merges their results."
       },
       "author": "Semdok",
-      "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-agent-team#readme",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-agent-team#readme",
       "repository": {
-        "url": "https://github.com/YumnamMomojit/Plugins",
+        "url": "https://github.com/Semdok/Plugins",
         "directory": "plugins/semdok-agent-team"
       },
       "versions": [
         {
           "version": "0.3.0",
-          "publishTimestamp": 1795835785,
+          "publishTimestamp": 1796188510,
           "engines": {
             "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
-            "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
+            "url": "https://github.com/Semdok/Plugins",
+            "commit": "e0659dfa3f88521751369842d5784764daa30ffc",
             "path": "plugins/semdok-agent-team"
           }
         }
@@ -47,22 +47,22 @@
         "en": "Browse the web like a person: browser-use on your Semdok models drives a real Chrome or Edge window, waits for pages to load, and reports what it found. Works with Agent Team for several browsers at once."
       },
       "author": "Semdok",
-      "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-browser#readme",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-browser#readme",
       "repository": {
-        "url": "https://github.com/YumnamMomojit/Plugins",
+        "url": "https://github.com/Semdok/Plugins",
         "directory": "plugins/semdok-browser"
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1795835785,
+          "publishTimestamp": 1796188510,
           "engines": {
             "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
-            "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
+            "url": "https://github.com/Semdok/Plugins",
+            "commit": "e0659dfa3f88521751369842d5784764daa30ffc",
             "path": "plugins/semdok-browser"
           }
         }
@@ -78,22 +78,22 @@
         "en": "Apps and data for the agent through MCP: Stripe, GitHub, Supabase, Linear, Notion and Vercel with one saved key, plus read-only BigQuery with a cost cap, Databricks Genie and SQL, and Gmail read and drafts. Secrets never go through the chat."
       },
       "author": "Semdok",
-      "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-connectors#readme",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-connectors#readme",
       "repository": {
-        "url": "https://github.com/YumnamMomojit/Plugins",
+        "url": "https://github.com/Semdok/Plugins",
         "directory": "plugins/semdok-connectors"
       },
       "versions": [
         {
           "version": "0.4.0",
-          "publishTimestamp": 1795835785,
+          "publishTimestamp": 1796188510,
           "engines": {
             "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
-            "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
+            "url": "https://github.com/Semdok/Plugins",
+            "commit": "e0659dfa3f88521751369842d5784764daa30ffc",
             "path": "plugins/semdok-connectors"
           }
         }
@@ -138,22 +138,22 @@
         "en": "AI job search based on career-ops: checks a job is still open, scores it against your CV, tailors your CV, cover letter and answers, preps interviews and tracks applications. Drafts only; you press Submit."
       },
       "author": "Semdok",
-      "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-job-search#readme",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-job-search#readme",
       "repository": {
-        "url": "https://github.com/YumnamMomojit/Plugins",
+        "url": "https://github.com/Semdok/Plugins",
         "directory": "plugins/semdok-job-search"
       },
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1794832839,
+          "publishTimestamp": 1796188510,
           "engines": {
             "dsh": ">=1.0.0 <2.0.0"
           },
           "source": {
             "type": "git",
-            "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "bc879a6db2fde6ca7ea9b78ebbb3194c9b2f74b2",
+            "url": "https://github.com/Semdok/Plugins",
+            "commit": "e0659dfa3f88521751369842d5784764daa30ffc",
             "path": "plugins/semdok-job-search"
           }
         }
@@ -169,22 +169,22 @@
         "en": "Add Sem, Semdok's 3D conversational assistant (live.semdok.com), to any website: HTML, React, Next.js, WordPress, Shopify, Wix, Webflow."
       },
       "author": "Semdok",
-      "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-live#readme",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-live#readme",
       "repository": {
-        "url": "https://github.com/YumnamMomojit/Plugins",
+        "url": "https://github.com/Semdok/Plugins",
         "directory": "plugins/semdok-live"
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1795835785,
+          "publishTimestamp": 1796188510,
           "engines": {
             "dsh": ">=1.2.7 <2.0.0"
           },
           "source": {
             "type": "git",
-            "url": "https://github.com/YumnamMomojit/Plugins",
-            "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
+            "url": "https://github.com/Semdok/Plugins",
+            "commit": "e0659dfa3f88521751369842d5784764daa30ffc",
             "path": "plugins/semdok-live"
           }
         }
@@ -200,9 +200,9 @@
         "en": "Multi-agent stock and crypto research (TradingAgents by Tauric Research) on your Semdok models. Research only, not financial advice."
       },
       "author": "Semdok",
-      "homepage": "https://github.com/YumnamMomojit/Plugins/tree/main/plugins/semdok-tradingagents#readme",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-tradingagents#readme",
       "repository": {
-        "url": "https://github.com/YumnamMomojit/Plugins",
+        "url": "https://github.com/Semdok/Plugins",
         "directory": "plugins/semdok-tradingagents"
       },
       "versions": [
@@ -214,7 +214,7 @@
           },
           "source": {
             "type": "git",
-            "url": "https://github.com/YumnamMomojit/Plugins",
+            "url": "https://github.com/Semdok/Plugins",
             "commit": "7bb78630f2f799fe2176b86901a0e9697677f390",
             "path": "plugins/semdok-tradingagents"
           }
