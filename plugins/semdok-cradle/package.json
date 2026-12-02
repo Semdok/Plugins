@@ -1,0 +1,49 @@
+{
+  "name": "semdok-cradle",
+  "version": "0.1.0",
+  "description": "Semdok Harness plugin: operate desktop apps and games with BAAI's Cradle agent on your Semdok models, using the real mouse and keyboard",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "skill.md",
+    "runner/cradle_runner.py",
+    "runner/cradle_main.py",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "semdok-harness",
+    "dsh-plugin",
+    "semdok",
+    "cradle",
+    "computer-use",
+    "desktop-agent",
+    "games"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=1.2.7 <2.0.0"
+  },
+  "os": [
+    "win32"
+  ],
+  "peerDependencies": {
+    "@semdok/tools": "*",
+    "@semdok/home-paths": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Semdok/Plugins.git",
+    "directory": "plugins/semdok-cradle"
+  },
+  "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-cradle#readme"
+}

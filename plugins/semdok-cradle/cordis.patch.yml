@@ -1,0 +1,17 @@
+# Adds the cradle_task tool (BAAI's Cradle on the Semdok models). Change the model or limits here, or override this
+# row in your profile's cordis.patch.yml.
+- insert:
+    - id: semdok-cradle
+      name: semdok-cradle
+      config:
+        baseURL: https://console.semdok.com/v1
+        apiKeyEnv: SEMDOK_API_KEY
+        # Cradle reads screenshots: use a model that sees images.
+        model: auto/claude-sonnet
+        # Most see-think-act rounds per task (the agent may ask for fewer or more, up to 200).
+        maxTurns: 30
+        # Segment Anything marks the clickable parts of each screenshot. auto: only with an NVIDIA GPU (on the CPU it
+        # takes minutes per screenshot); on: always; off: never.
+        useSam: auto
+        # Rank Cradle's skills with a local word-matching embedding instead of an OpenAI embedding model.
+        localEmbeddings: true

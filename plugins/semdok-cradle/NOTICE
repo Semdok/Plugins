@@ -1,0 +1,13 @@
+Copyright (c) 2026 Semdok
+
+This plugin installs and runs Cradle (https://github.com/BAAI-Agents/Cradle),
+Copyright (c) 2024 BAAI-Agents, licensed under the MIT License. Cradle is downloaded
+unchanged from GitHub at commit d7752fccf890d8d3818cd1d435f3705f604a1339 during setup;
+it is not included in this package.
+
+Setup also installs, from their official sources and under their own licences:
+- Python 3.10 (python-build-standalone, Python Software Foundation License)
+- PyTorch and torchvision (BSD-3-Clause), CPU builds
+- Segment Anything and its ViT-H model (Meta, Apache-2.0)
+- GroundingDINO and its Swin-B model (IDEA-Research, Apache-2.0), only for the game set-ups
+- Cradle's Python requirements from PyPI (see Cradle's requirements.txt)

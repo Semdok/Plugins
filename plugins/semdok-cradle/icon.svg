@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b6b4f"/>
+      <stop offset="1" stop-color="#033226"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8de8e"/>
+      <stop offset="1" stop-color="#c9922a"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- monitor -->
+  <rect x="16" y="22" width="80" height="56" rx="8" fill="#0f2a22" stroke="#6ee7b7" stroke-width="3"/>
+  <rect x="44" y="78" width="24" height="8" fill="#6ee7b7"/>
+  <rect x="34" y="86" width="44" height="5" rx="2.5" fill="#6ee7b7"/>
+  <!-- windows on screen -->
+  <rect x="25" y="31" width="28" height="18" rx="3" fill="#2d6b56"/>
+  <rect x="58" y="31" width="29" height="10" rx="3" fill="#1d4a3b"/>
+  <rect x="58" y="45" width="29" height="24" rx="3" fill="#2d6b56"/>
+  <rect x="25" y="53" width="28" height="16" rx="3" fill="#1d4a3b"/>
+  <!-- game controller -->
+  <path d="M74 92 h34 a12 12 0 0 1 11 16 l-3 7 a7 7 0 0 1 -12 1 l-4 -6 h-18 l-4 6 a7 7 0 0 1 -12 -1 l-3 -7 a12 12 0 0 1 11 -16 z" fill="url(#gold)" stroke="#0f2a22" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="80" y="101" width="10" height="3" rx="1.5" fill="#0f2a22"/>
+  <rect x="83.5" y="97.5" width="3" height="10" rx="1.5" fill="#0f2a22"/>
+  <circle cx="102" cy="99.5" r="2.4" fill="#0f2a22"/>
+  <circle cx="108" cy="104.5" r="2.4" fill="#0f2a22"/>
+  <!-- pointer -->
+  <path d="M66 48 L66 74 L72 68 L77 78 L82 75.5 L77 66 L85 66 Z" fill="#f8de8e" stroke="#0f2a22" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M110 10l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#f8de8e"/>
+</svg>
