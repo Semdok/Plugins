@@ -1,0 +1,45 @@
+{
+  "name": "semdok-freefall",
+  "version": "0.1.0",
+  "description": "Semdok Harness plugin: the Freefall voice and screen agent through its MCP server, planning on your Semdok models",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "skill.md",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "semdok-harness",
+    "dsh-plugin",
+    "semdok",
+    "freefall",
+    "mcp",
+    "computer-use",
+    "screen-agent"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=1.2.8 <3.0.0"
+  },
+  "peerDependencies": {
+    "@semdok/tools": "*",
+    "@semdok/mcp-client": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Semdok/Plugins.git",
+    "directory": "plugins/semdok-freefall"
+  },
+  "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-freefall#readme"
+}

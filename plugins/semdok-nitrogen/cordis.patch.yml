@@ -1,0 +1,15 @@
+# Adds the browser_game_play tool. Change the browser or time limits here, or override this row in your profile's
+# cordis.patch.yml.
+- insert:
+    - id: semdok-nitrogen
+      name: semdok-nitrogen
+      config:
+        # Leave empty to let the plugin set up its own Python packages (Playwright and Pillow) on first use. Or set a
+        # Python 3.11+ that already has them, for example: python
+        python: ''
+        # Uses the browser already on this computer: msedge, chrome or chromium.
+        browser: msedge
+        # Longest play time one run may ask for, in seconds.
+        maxSeconds: 180
+        # How long to wait for you to click the game and press F8, in seconds.
+        readySeconds: 90

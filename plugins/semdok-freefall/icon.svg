@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b6b4f"/>
+      <stop offset="1" stop-color="#033226"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8de8e"/>
+      <stop offset="1" stop-color="#c9922a"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- screen -->
+  <rect x="16" y="22" width="78" height="54" rx="8" fill="#0f2a22" stroke="#6ee7b7" stroke-width="3"/>
+  <rect x="44" y="76" width="22" height="8" fill="#6ee7b7"/>
+  <rect x="34" y="84" width="42" height="5" rx="2.5" fill="#6ee7b7"/>
+  <!-- target ring and pointer -->
+  <circle cx="50" cy="48" r="12" fill="none" stroke="#2d6b56" stroke-width="3"/>
+  <circle cx="50" cy="48" r="4" fill="#6ee7b7"/>
+  <path d="M58 54 L58 74 L63 69 L67 78 L71 76 L67 67 L74 67 Z" fill="url(#gold)" stroke="#033226" stroke-width="1.5"/>
+  <!-- voice waves -->
+  <path d="M100 40 q8 12 0 24" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M108 32 q14 20 0 40" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+  <rect x="20" y="96" width="88" height="14" rx="7" fill="#0f2a22" stroke="#6ee7b7" stroke-width="2"/>
+  <path d="M30 103 h6 M40 99 v8 M46 101 v4 M52 98 v10 M58 101 v4 M64 99 v8 M70 102 v2" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+</svg>

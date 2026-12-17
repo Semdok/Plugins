@@ -1,0 +1,8 @@
+Semdok Freefall
+Copyright (c) 2026 Semdok
+
+This plugin connects Freefall (https://github.com/walidboulanouar/freefall) through its MCP
+server. Freefall is open source under the MIT License, by Walid Boulanouar and the Freefall
+contributors. Freefall is not included in this package and is not downloaded by it: install
+it yourself from its official releases. Freefall sends screenshots and task text to the
+model it is configured with; with this plugin that is your Semdok account.

@@ -1,0 +1,12 @@
+Semdok NitroGen
+Copyright (c) 2026 Semdok
+
+This plugin is an adapter for NitroGen (https://github.com/MineDojo/NitroGen) by MineDojo
+and NVIDIA. NitroGen's code and the nvidia/NitroGen model weights are not included in this
+package and are not downloaded by it. To use nitrogen mode, install them yourself on a
+computer with an NVIDIA GPU, under their own licences: read the NitroGen repository's
+licence and the NVIDIA model terms at https://huggingface.co/nvidia/NitroGen first.
+
+On first use the plugin installs, from PyPI and under their own licences:
+- Playwright for Python (Apache-2.0), using the browser already on this computer
+- Pillow (MIT-CMU)

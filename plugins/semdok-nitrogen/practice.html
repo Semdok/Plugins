@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Orbit catch · Semdok</title>
+<style>
+body{margin:0;background:#080d1d;color:#edf4ff;font:16px system-ui}main{width:min(88vw,850px);margin:6vh auto}
+header,footer{display:flex;align-items:center;justify-content:space-between}small{letter-spacing:.18em;color:#91a9da}
+h1{font-size:32px;margin:5px 0 18px}canvas{width:100%;border-radius:20px;outline:1px solid #354665}
+footer{color:#aabbda;padding-top:16px}output{font-size:22px;color:#fbc66b}kbd{border:1px solid #536486;padding:3px 9px;border-radius:6px}
+</style><main><header><div><small>SEMDOK / PRACTICE</small><h1>Orbit catch</h1></div><output>0 catches</output></header>
+<canvas tabindex="0" width="800" height="420"></canvas><footer><span>Automatic play · Local tracking</span><span><kbd>Esc</kbd> Stop</span></footer></main>
+<script>
+const canvas=document.querySelector('canvas'), c=canvas.getContext('2d'), counter=document.querySelector('output')
+const held=new Set()
+onkeydown=e=>held.add(e.key)
+onkeyup=e=>held.delete(e.key)
+let x=400,y=24,cycle=0,score=0,last=performance.now()
+function paint(now){
+ const dt=Math.min(.07,(now-last)/1000)
+ last=now
+ x=Math.max(52,Math.min(748,x+dt*400*(held.has('ArrowRight')-held.has('ArrowLeft'))))
+ const tx=[168,624,264,510,130,678][cycle%6]
+ y+=dt*164
+ if(y>=355){
+  if(Math.abs(x-tx)<58) {score++;counter.value=score+' catches'}
+  cycle++;y=24
+ }
+ const sky=c.createLinearGradient(0,0,0,420)
+ sky.addColorStop(0,'#121934');sky.addColorStop(1,'#213765')
+ c.fillStyle=sky;c.fillRect(0,0,800,420)
+ c.fillStyle='#7187b2'
+ for(let i=0;i<95;i++)c.fillRect(i*107%800,i*i*37%420,2,2)
+ c.shadowBlur=24;c.shadowColor=c.fillStyle='#ffbe55';c.beginPath();c.arc(tx,y,15,0,7);c.fill()
+ c.shadowColor=c.fillStyle='#4debd5';c.beginPath();c.roundRect(x-52,366,104,16,8);c.fill();c.shadowBlur=0
+ requestAnimationFrame(paint)
+}
+requestAnimationFrame(paint)
+</script></html>

@@ -1,0 +1,52 @@
+{
+  "name": "semdok-nitrogen",
+  "version": "0.1.4",
+  "description": "Semdok Harness plugin: play keyboard-controlled browser games automatically, with NVIDIA's NitroGen model or local color tracking",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "runner.py",
+    "polytrack.py",
+    "bridge.py",
+    "practice.html",
+    "requirements.txt",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "semdok-harness",
+    "dsh-plugin",
+    "semdok",
+    "nitrogen",
+    "games",
+    "browser-games",
+    "playwright"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=1.2.8 <3.0.0"
+  },
+  "os": [
+    "win32"
+  ],
+  "peerDependencies": {
+    "@semdok/tools": "*",
+    "@semdok/home-paths": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Semdok/Plugins.git",
+    "directory": "plugins/semdok-nitrogen"
+  },
+  "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-nitrogen#readme"
+}

@@ -1,0 +1,17 @@
+# Connects the Freefall voice and screen agent through its MCP server. Change the model or the Freefall program here,
+# or override this row in your profile's cordis.patch.yml.
+- insert:
+    - id: semdok-freefall
+      name: semdok-freefall
+      config:
+        # Leave empty to find Freefall automatically: the Windows installer's folder (Program Files\Freefall), then a
+        # freefall program on PATH. Or set the full path of a freefall program (args are added before "mcp").
+        command: ''
+        args: []
+        # Freefall's planner, through its OpenAI-compatible adapter. It reads screenshots: use a model that sees images.
+        baseURL: https://console.semdok.com/v1
+        apiKeyEnv: SEMDOK_API_KEY
+        model: auto/claude-sonnet
+        # Freefall's fast decision model: local (offline rules, no extra model calls) or
+        # structured:openai-compatible:<model> to ask a Semdok model.
+        decider: local
