@@ -156,6 +156,37 @@
       "icon": "icons/semdok-egm.svg"
     },
     {
+      "name": "semdok-freefall",
+      "title": {
+        "en": "Freefall"
+      },
+      "description": {
+        "en": "Voice and screen agent Freefall (MIT, by Walid Boulanouar) through its MCP server, planning on your Semdok models: look at the screen, run tasks in dry-run, guide or background mode, and stop at once. Needs the Freefall app installed."
+      },
+      "author": "Semdok",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-freefall#readme",
+      "repository": {
+        "url": "https://github.com/Semdok/Plugins",
+        "directory": "plugins/semdok-freefall"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797488330,
+          "engines": {
+            "dsh": ">=1.2.8 <3.0.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Semdok/Plugins",
+            "commit": "57f97b180bfce41a53ac9e52e98dd89b3f39c268",
+            "path": "plugins/semdok-freefall"
+          }
+        }
+      ],
+      "icon": "icons/semdok-freefall.svg"
+    },
+    {
       "name": "semdok-job-search",
       "title": {
         "en": "Semdok Job Search"
@@ -216,6 +247,37 @@
         }
       ],
       "icon": "icons/semdok-live.svg"
+    },
+    {
+      "name": "semdok-nitrogen",
+      "title": {
+        "en": "Semdok NitroGen"
+      },
+      "description": {
+        "en": "Play browser games automatically: NVIDIA's NitroGen model (on your own GPU computer) or simple color tracking presses the keys in a separate Edge window. Every run asks first. Use only where the game allows automation."
+      },
+      "author": "Semdok",
+      "homepage": "https://github.com/Semdok/Plugins/tree/main/plugins/semdok-nitrogen#readme",
+      "repository": {
+        "url": "https://github.com/Semdok/Plugins",
+        "directory": "plugins/semdok-nitrogen"
+      },
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1797488330,
+          "engines": {
+            "dsh": ">=1.2.8 <3.0.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Semdok/Plugins",
+            "commit": "57f97b180bfce41a53ac9e52e98dd89b3f39c268",
+            "path": "plugins/semdok-nitrogen"
+          }
+        }
+      ],
+      "icon": "icons/semdok-nitrogen.svg"
     },
     {
       "name": "semdok-tradingagents",
